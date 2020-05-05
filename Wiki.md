@@ -1,4 +1,4 @@
-Welcome to the Wiki Home page! You can go to the code page to read the readme on how to install the project. You can also find our documentation on API's, design, and ways to contribute towards this project here on the wiki.
+Welcome to the Wiki Home page! You can go to the code page to read the readme on how to install the project, as well as authors of the project and its usage. You can also find our documentation on API's, design, and ways to contribute towards this project here on the wiki.
 
 **ABOUT**
 
